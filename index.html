@@ -1,105 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mi Zhou</title>
   <style>
-    :root { --primary: #1a202c; --accent: #2b6cb0; --text: #2d3748; --muted: #718096; --bg: #ffffff; --card: #f7fafc; --border: #e2e8f0; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: var(--text); background: var(--bg); line-height: 1.65; max-width: 820px; margin: 0 auto; padding: 48px 24px 70px; }
-    header { display: flex; gap: 26px; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 28px; }
-    .avatar { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border); flex-shrink: 0; }
-    h1 { font-size: 2rem; color: var(--primary); font-weight: 700; margin-bottom: 4px; }
-    .degree-line { font-size: 0.98rem; color: var(--muted); margin-bottom: 8px; }
-    .nav-links { font-size: 0.96rem; color: var(--text); }
-    .nav-links a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    .nav-links a:hover { text-decoration: underline; }
-    .sep { margin: 0 10px; color: #cbd5e0; }
-    h2 { font-size: 1.15rem; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 5px; margin: 28px 0 14px; font-weight: 600; }
-    p { margin-bottom: 12px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 18px; }
-    .tag { background: var(--card); border: 1px solid var(--border); padding: 3px 11px; border-radius: 14px; font-size: 0.85rem; color: var(--text); }
-    ul { padding-left: 20px; margin-bottom: 14px; }
-    li { margin-bottom: 8px; }
-    .row { display: flex; justify-content: space-between; font-weight: 600; color: var(--primary); }
-    .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 6px; }
-    .block { margin-bottom: 16px; }
-    footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); text-align: center; }
-    @media (max-width: 600px) { header { flex-direction: column; text-align: center; } }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: #2d3748; line-height: 1.65; max-width: 800px; margin: 0 auto; padding: 48px 24px 70px; }
+    header { display: flex; gap: 24px; align-items: center; padding-bottom: 24px; border-bottom: 1px solid #e2e8f0; margin-bottom: 28px; }
+    .avatar { width: 115px; height: 115px; border-radius: 50%; object-fit: cover; border: 1px solid #e2e8f0; }
+    h1 { font-size: 1.95rem; color: #1a202c; margin: 0 0 4px 0; }
+    .deg { color: #718096; margin-bottom: 8px; }
+    .links a { color: #2b6cb0; text-decoration: none; font-weight: 500; }
+    .links a:hover { text-decoration: underline; }
+    h2 { font-size: 1.15rem; color: #1a202c; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; margin: 28px 0 12px 0; }
+    .tag { display: inline-block; background: #f7fafc; border: 1px solid #e2e8f0; padding: 3px 10px; border-radius: 12px; font-size: 0.85rem; margin: 3px 4px 3px 0; }
+    .row { display: flex; justify-content: space-between; font-weight: 600; color: #1a202c; margin-top: 12px; }
+    .sub { color: #718096; font-size: 0.92rem; margin-bottom: 4px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid #e2e8f0; font-size: 0.85rem; color: #718096; text-align: center; }
+    @media print {
+      body { padding: 10px 16px; max-width: 100%; font-size: 0.92rem; line-height: 1.45; }
+      header { padding-bottom: 12px; margin-bottom: 16px; }
+      .avatar, .links, footer { display: none !important; }
+      h2 { margin: 16px 0 8px 0; }
+    }
   </style>
 </head>
 <body>
   <header>
-    <img src="photo.jpg" alt="Mi Zhou" class="avatar" onerror="this.style.display='none'" />
+    <img src="photo.jpg" alt="Mi Zhou" class="avatar" onerror="this.style.display='none'">
     <div>
       <h1>Mi Zhou</h1>
-      <div class="degree-line">Ph.D. in Linguistics &bull; M.S. in Computer Science</div>
-      <div class="nav-links">
-        <a href="Mi_Zhou_CV_Computational_NLP.pdf" target="_blank">Curriculum Vitae (PDF)</a>
-        <span class="sep">|</span>
+      <div class="deg">Ph.D. in Linguistics &bull; M.S. in Computer Science</div>
+      <div class="links">
+        <a href="Mi_Zhou_CV.pdf" target="_blank">Curriculum Vitae (PDF)</a> &nbsp;|&nbsp;
         <a href="mailto:minazzm8@gmail.com">minazzm8@gmail.com</a>
       </div>
     </div>
   </header>
 
-  <section>
-    <h2>About</h2>
-    <p>I am a linguist and software engineer based in New Jersey. I received my <strong>Ph.D. in Linguistics</strong> from The Hong Kong Polytechnic University (supervised by Prof. Chu-Ren Huang, Prof. Yao Yao, and Prof. Dingxu Shi) and my <strong>M.S. in Computer Science</strong> from Florida State University. Currently, I work as a Software Engineer at FINRA building internal AI platform services, MCP/agent integrations, and large-scale PySpark data pipelines.</p>
-    <p>My research interests lie at the intersection of <strong>formal semantics/pragmatics</strong> and <strong>AI/data engineering</strong>. Building on my doctoral work on non-truth-conditional meaning and speaker-oriented adverbs in Mandarin Chinese, I am interested in modeling subjective stance, counter-expectational inference, and cross-regional Sinophone variation in Large Language Models (LLMs).</p>
-    <div class="tags">
-      <span class="tag">Formal &amp; Computational Pragmatics</span>
-      <span class="tag">Subjective Meaning &amp; Stance</span>
-      <span class="tag">LLM Evaluation</span>
-      <span class="tag">AI Agents &amp; MCP</span>
-      <span class="tag">Chinese Linguistics &amp; Dialectology</span>
-    </div>
-  </section>
+  <h2>About</h2>
+  <p>I am a linguist and software engineer based in New Jersey. I received my <strong>Ph.D. in Linguistics</strong> from The Hong Kong Polytechnic University (supervised by Prof. Yao Yao and Prof. Chu-Ren Huang; initial advisor: Prof. Dingxu Shi) and my <strong>M.S. in Computer Science</strong> from Florida State University. Currently, I work as a Software Engineer at FINRA building internal AI platform services, MCP/agent integrations, and large-scale PySpark data pipelines.</p>
+  <p>My research interests lie at the intersection of <strong>Chinese semantics and pragmatics</strong> with <strong>computational linguistics and AI engineering</strong>. Building on my doctoral work on non-truth-conditional meaning and speaker-oriented adverbs in Mandarin Chinese, I am interested in modeling subjective stance, counter-expectational inference, and cross-regional Sinophone variation in Large Language Models (LLMs).</p>
+  <div>
+    <span class="tag">Computational Semantics &amp; Pragmatics</span>
+    <span class="tag">Subjective Meaning &amp; Stance</span>
+    <span class="tag">LLM Evaluation</span>
+    <span class="tag">AI Agents &amp; MCP</span>
+    <span class="tag">Chinese Linguistics &amp; Dialectology</span>
+  </div>
 
-  <section>
-    <h2>Education</h2>
-    <div class="block"><div class="row"><span>Florida State University</span><span>2022</span></div><div class="sub">M.S. in Computer Science</div></div>
-    <div class="block"><div class="row"><span>The Hong Kong Polytechnic University</span><span>2018</span></div><div class="sub">Ph.D. in Linguistics &mdash; <em>Inter-propositional Logic and Speaker-oriented Adverbs: Case Study of Mandarin Adverb pianpian</em></div></div>
-    <div class="block"><div class="row"><span>Peking University</span><span>2014</span></div><div class="sub">M.A. in Linguistics and Applied Linguistics</div></div>
-    <div class="block"><div class="row"><span>Beijing Language and Culture University</span><span>2010</span></div><div class="sub">B.A. in Teaching Chinese as a Foreign Language (TCFL)</div></div>
-  </section>
+  <h2>Education</h2>
+  <div class="row"><span>Florida State University</span><span>2022</span></div>
+  <div class="sub">M.S. in Computer Science</div>
+  <div class="row"><span>The Hong Kong Polytechnic University</span><span>2018</span></div>
+  <div class="sub">Ph.D. in Linguistics &mdash; <em>Dissertation: Inter-propositional Logic and Speaker-oriented Adverbs: Case Study of Mandarin Adverb pianpian</em></div>
+  <div class="row"><span>Peking University</span><span>2014</span></div>
+  <div class="sub">M.A. in Linguistics and Applied Linguistics &mdash; <em>Thesis: Perfect, Perfective and Related TAM Markers in Yongshou Dialect</em></div>
+  <div class="row"><span>Beijing Language and Culture University</span><span>2010</span></div>
+  <div class="sub">B.A. in Teaching Chinese as a Foreign Language (TCFL)</div>
 
-  <section>
-    <h2>Selected Publications</h2>
-    <ul>
-      <li><strong>Shi, D., Zhou, M., &amp; Yao, Y.</strong> (2017). Evaluative Adverbs and Background Proposition: The Syntax and Semantics of <em>Pianpian</em>. <em>Foreign Language Teaching and Research</em>, 49(6), 889&ndash;901.</li>
-      <li><strong>Zhou, M., &amp; Yao, Y.</strong> (2017). When Speaker-oriented Adverb also Functions as Focus Particle: Syntax and Semantics of Mandarin Chinese <em>Pianpian</em>. <em>Proceedings of NACCL-29</em>.</li>
-      <li><strong>Zhou, M., Yao, Y., &amp; Huang, C.-R.</strong> (2017). Multi-dimensional Meanings of Subjective Adverbs: Case Study of Mandarin Chinese Adverb <em>Pianpian</em>. <em>Proceedings of PACLIC 31</em>.</li>
-    </ul>
-  </section>
+  <h2>Publications</h2>
+  <ul>
+    <li><strong>Shi, D., Zhou, M., &amp; Yao, Y.</strong> (2017). Evaluative Adverbs and Background Proposition: The Syntax and Semantics of <em>Pianpian</em>. <em>Foreign Language Teaching and Research (Waiyu Jiaoxue yu Yanjiu)</em>, 49(6), 889&ndash;901.</li>
+    <li><strong>Zhou, M., &amp; Yao, Y.</strong> (2017). When Speaker-oriented Adverb also Functions as Focus Particle: Syntax and Semantics of Mandarin Chinese <em>Pianpian</em>. <em>Proceedings of NACCL-29</em>.</li>
+    <li><strong>Zhou, M., Yao, Y., &amp; Huang, C.-R.</strong> (2017). Multi-dimensional Meanings of Subjective Adverbs: Case Study of Mandarin Chinese Adverb <em>Pianpian</em>. <em>Proceedings of PACLIC 31</em>.</li>
+  </ul>
 
-  <section>
-    <h2>Research &amp; Engineering Experience</h2>
-    <div class="block">
-      <div class="row"><span>Financial Industry Regulatory Authority (FINRA)</span><span>2023 &ndash; Present</span></div>
-      <div class="sub">Software Engineer (AI Platforms, Data Engineering &amp; Full-Stack)</div>
-      <ul>
-        <li>Architect Python/AWS Lambda and API Gateway microservices for internal AI model lifecycle registration, author reusable AI agent skills, and develop MCP server integrations for enterprise GenAI tools.</li>
-        <li>Trained and evaluated classification models (Random Forest, LightGBM, Gradient Boosting) on 7,000+ records and developed automated Python/PySpark data pipelines in Dataiku.</li>
-      </ul>
-    </div>
-    <div class="block">
-      <div class="row"><span>Florida State University, Department of Computer Science</span><span>2022</span></div>
-      <div class="sub">Research Software Engineer (Advisor: Prof. Jie Yang)</div>
-      <ul><li>Built research data processing pipelines and computational utilities supporting faculty-led computer science research.</li></ul>
-    </div>
-    <div class="block">
-      <div class="row"><span>Xidian University</span><span>2018 &ndash; 2019</span></div>
-      <div class="sub">Assistant Professor in Applied Linguistics (Full-Time)</div>
-      <ul><li>Designed syllabi and taught undergraduate and graduate courses in academic writing, cross-cultural communication, and applied linguistics.</li></ul>
-    </div>
-    <div class="block">
-      <div class="row"><span>Institute of Computational Linguistics (ICL), Peking University</span><span>2012 &ndash; 2014</span></div>
-      <div class="sub">Graduate Research Assistant</div>
-      <ul><li>Contributed to Chinese semantic understanding algorithms, large-scale sentiment lexicon collocation extraction, and a Chinese QA system.</li></ul>
-    </div>
-  </section>
+  <h2>Selected Conference Presentations</h2>
+  <ul>
+    <li><strong>Zhou, M., Yao, Y., &amp; Shi, D.</strong> (2017). On the syntactic and semantic properties of the Mandarin speaker-oriented adverb <em>pianpian</em>. <em>ICCCG-9</em>, Yonsei University, Seoul. <strong>(Second Prize, Rising Star in Syntax)</strong></li>
+    <li><strong>Zhou, M., &amp; Yao, Y.</strong> (2017). Exclusive and strictly scalar focus particle <em>pianpian</em> in Mandarin Chinese. <em>NACCL-29</em>, Rutgers University, New Brunswick, NJ.</li>
+    <li><strong>Zhou, M.</strong> (2016). Rethinking of the semantic properties of Mandarin adverb <em>zai</em>. <em>International Symposium on Teaching Chinese as a Foreign Language</em>, National United University, Miaoli.</li>
+    <li><strong>Zhou, M.</strong> (2016). Dissimilarities of <em>uo</em> and <em>t&#688;a</em> when referring to third person singular in Chinese Guanzhong dialect. <em>IACL-24</em>, Beijing.</li>
+    <li><strong>Zhou, M.</strong> (2015). From pronoun to topic marker and then to discourse marker: The grammaticalization of <em>ni</em> in Yongshou dialect. <em>2nd International Symposium on Typology</em>, Nanchang.</li>
+    <li><strong>Zhou, M.</strong> (2013). The grammaticalization of the multi-functional <em>ge</em> in Chinese Guanzhong dialect. <em>IACL-21</em>, National Taiwan Normal University, Taipei.</li>
+  </ul>
 
-  <footer>&copy; 2026 Mi Zhou</footer>
+  <h2>Research &amp; Engineering Experience</h2>
+  <div class="row"><span>Financial Industry Regulatory Authority (FINRA)</span><span>2023 &ndash; Present</span></div>
+  <div class="sub">Software Engineer (AI Platforms, Data Engineering &amp; Full-Stack)</div>
+  <ul>
+    <li>Architect Python/AWS Lambda and API Gateway microservices for internal AI model lifecycle registration, author reusable AI agent skills, and develop MCP server integrations for enterprise GenAI tools.</li>
+    <li>Trained and evaluated classification models (Random Forest, LightGBM, Gradient Boosting, Logistic Regression) on 7,000+ historical records to detect release risks early.</li>
+    <li>Develop automated Python/PySpark data pipelines in Dataiku, Splunk/Grafana dashboards across 200+ applications, and full-stack metadata catalogs (PostgreSQL/Flyway, Spring Boot, Angular).</li>
+  </ul>
+
+  <div class="row"><span>Florida State University, Department of Computer Science</span><span>May 2022 &ndash; Dec 2022</span></div>
+  <div class="sub">Research Software Engineer (Advisor: Prof. Jie Yang)</div>
+  <ul><li>Built research data processing pipelines and computational utilities supporting faculty-led computer science research.</li></ul>
+
+  <div class="row"><span>Institute of Computational Linguistics (ICL), Peking University</span><span>2012 &ndash; 2014</span></div>
+  <div class="sub">Graduate Research Assistant</div>
+  <ul><li>Contributed to projects on Chinese semantic understanding algorithms, large-scale sentiment lexicon collocation extraction, and a Chinese question-answering system.</li></ul>
+
+  <div class="row"><span>Getty Images Co., Ltd.</span><span>2012 &ndash; 2014</span></div>
+  <div class="sub">Language Engineering Intern</div>
+  <ul><li>Built bilingual metadata taxonomies and controlled vocabularies for Chinese&ndash;English cross-lingual search.</li></ul>
+
+  <h2>University Teaching Experience</h2>
+  <div class="row"><span>Xidian University</span><span>Nov 2018 &ndash; Dec 2019</span></div>
+  <div class="sub">Assistant Professor in Applied Linguistics (Full-Time)</div>
+  <ul><li>Designed syllabi, delivered lectures, and led seminars for undergraduate and graduate courses in academic writing, cross-cultural communication, and applied linguistics (taught in English and Mandarin).</li></ul>
+
+  <div class="row"><span>Florida State University</span><span>2021 &ndash; 2022</span></div>
+  <div class="sub">Graduate Teaching Assistant (Computer Science) &amp; Part-Time Mandarin Instructor</div>
+  <ul><li>Served as Teaching Assistant for undergraduate computer science core courses including Computer Organization (Assembly Language), Data Structures &amp; Algorithms, and Introductory Programming, alongside part-time Mandarin instruction.</li></ul>
+
+  <h2>Honors &amp; Fieldwork</h2>
+  <ul>
+    <li><strong>Second Prize, Rising Star in Syntax</strong> &mdash; 9th International Conference on Construction Grammar (ICCCG-9), Yonsei University (2017)</li>
+    <li><strong>Linguistic Fieldwork</strong> &mdash; Hmong (2014) and Southern Min (2012)</li>
+  </ul>
+
+  <footer>&copy; 2026 Mi Zhou &bull; Woodbridge, NJ</footer>
 </body>
 </html>
